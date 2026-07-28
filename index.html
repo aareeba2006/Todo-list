@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.2.0/css/all.min.css" rel="stylesheet">
+     -->
+</head>
+
+<body>
+    <div class="container">
+        <div class="home">
+            <div class="box-1">
+                <div class="box-1-right">
+                    <h1>Todo App</h1>
+                    <p style="font-size: 15px;">Keep it up!</p> <br>
+                    <div id="progress">
+                        <div id=progress-bar></div>
+                    </div>
+                </div>
+                <div class="box-1-left">
+                    <h1 id="count">0 / 0</h1>
+                </div>
+            </div>
+            <form action="" onsubmit="formSubmit(event)">
+                
+                <input type="text" id="Task" placeholder="Write your task">
+                <button id="newTask" type="submit">+</button>
+          
+            </form>
+            <ul class="task-list"></ul>
+        </div>
+    </div>
+      <script
+            src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@4.3.2/tsparticles.confetti.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
